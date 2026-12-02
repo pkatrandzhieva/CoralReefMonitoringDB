@@ -1,0 +1,2 @@
+SELECT * FROM StudiesConditions
+WHERE StudyDate BETWEEN '2025-01-01' AND '2026-01-01'
